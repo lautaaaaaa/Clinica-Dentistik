@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Dentistik es un consultorio dental en Aguascalientes con enfoque en salud bucal integral: ortodoncia, endodoncia, limpieza dental y revisión con toma de signos vitales. Agenda tu cita con nuestro equipo de doctoras." />
+  <meta name="keywords" content="dentista Aguascalientes, ortodoncia Aguascalientes, endodoncia, consultorio dental, Dentistik, salud bucal integral, guardas dentales" />
+  <meta property="og:title" content="Dentistik · Consultorio Dental en Aguascalientes" />
+  <meta property="og:description" content="Salud bucal integral: revisamos presión arterial y glucosa antes de cada tratamiento. Equipo de doctoras certificadas AMO/AAO/WFO." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#223B30" />
+  <title>Dentistik · Consultorio Dental en Aguascalientes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=20260702" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦷</text></svg>" />
+</head>
+<body>
+
+  <!-- ════ NAV ════ -->
+  <nav class="nav" id="main-nav" aria-label="Navegación principal">
+    <div class="container">
+      <div class="nav__inner">
+        <a href="#" class="nav__logo" aria-label="Inicio Dentistik">
+          <img class="nav__logo-img" src="assets/img/logo.jpg" alt="" />
+          <span class="nav__logo-text">
+            <span class="nav__logo-name">Dentistik</span>
+            <span class="nav__logo-sub">Consultorio Dental · Aguascalientes</span>
+          </span>
+        </a>
+        <ul class="nav__links">
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#doctora">Equipo</a></li>
+          <li><a href="#testimonios">Testimonios</a></li>
+          <li><a href="#ubicacion">Ubicación</a></li>
+        </ul>
+        <div class="nav__actions">
+          <a href="#booking" class="nav__cta">Agendar Cita</a>
+          <button class="nav__hamburger" aria-label="Menú" aria-expanded="false" id="nav-hamburger">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ════ HERO ════ -->
+  <section class="hero" id="inicio" aria-label="Inicio">
+    <div class="hero__bg">
+      <img src="assets/img/hero.jpg" alt="Consultorio Dentistik" loading="eager" fetchpriority="high" />
+    </div>
+    <div class="hero__overlay" aria-hidden="true"></div>
+    <div class="hero__glow" aria-hidden="true"></div>
+    <div class="hero__portrait" aria-hidden="true">
+      <img src="assets/img/doctor-hero.jpg" alt="" />
+    </div>
+    <div class="container">
+      <div class="hero__content">
+        <div class="hero__eyebrow">
+          <span class="hero__dot" aria-hidden="true"></span>
+          <span class="hero__eyebrow-text">Salud Bucal Integral · Aguascalientes · México</span>
+        </div>
+        <h1 class="hero__title">
+          Cuidamos tu sonrisa,<br>
+          <em>cuidamos tu salud</em>
+        </h1>
+        <p class="hero__sub">En Dentistik revisamos presión arterial y glucosa antes de cada tratamiento, porque tu boca es parte de tu salud general. Equipo de doctoras certificadas AMO / AAO / WFO.</p>
+        <div class="hero__actions">
+          <a href="#booking" class="btn btn-primary">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+            Agendar Consulta
+          </a>
+          <a href="https://wa.me/524499065314?text=Hola%20Dentistik%2C%20quiero%20agendar%20una%20consulta" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+            <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.124.558 4.117 1.534 5.849L0 24l6.335-1.512A11.946 11.946 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.814 9.814 0 01-5.003-1.373l-.359-.212-3.754.897.934-3.65-.235-.374A9.799 9.799 0 012.182 12C2.182 6.576 6.576 2.182 12 2.182S21.818 6.576 21.818 12 17.424 21.818 12 21.818z"/></svg>
+            Escribir por WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════ TRUST STRIP ════ -->
+  <section class="trust-strip" aria-label="Indicadores de confianza">
+    <div class="container">
+      <div class="trust-strip__grid">
+        <div class="trust-strip__item reveal">
+          <span class="trust-strip__num">
+            <svg class="trust-strip__star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.02 6.6.83-4.85 4.6 1.27 6.55L12 17.4l-5.92 3.1 1.27-6.55-4.85-4.6 6.6-.83z"/></svg>
+            4.8
+          </span>
+          <span class="trust-strip__label">en Google Maps</span>
+        </div>
+        <div class="trust-strip__item reveal">
+          <span class="trust-strip__num" data-count-to="1000" data-suffix="+">1000+</span>
+          <span class="trust-strip__label">Pacientes atendidos</span>
+        </div>
+        <div class="trust-strip__item reveal">
+          <span class="trust-strip__icon" aria-hidden="true">🩺</span>
+          <span class="trust-strip__label">Signos vitales antes de cada tratamiento</span>
+        </div>
+        <div class="trust-strip__item reveal">
+          <span class="trust-strip__icon" aria-hidden="true">🏅</span>
+          <span class="trust-strip__label">Miembro AMO / AAO / WFO</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════ TESTIMONIOS ════ -->
+  <section id="testimonios" aria-labelledby="testimonios-title">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-kicker">Testimonios</span>
+        <h2 id="testimonios-title">Sonrisas que hablan por sí solas</h2>
+        <p>Reseñas reales de pacientes en Google.</p>
+      </div>
+      <div class="reviews__grid">
+        <!-- CARD 1 -->
+        <div class="review-card reveal">
+          <div class="review-card__header">
+            <div class="review-card__left">
+              <div class="review-avatar" style="background:#375C4A" aria-hidden="true">A</div>
+              <div>
+                <span class="review-card__name">Arlette G.</span>
+                <span class="review-card__date">Paciente verificada · Local Guide</span>
+              </div>
+            </div>
+            <svg class="google-g" viewBox="0 0 24 24" aria-label="Google review">
+              <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
+              <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
+              <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/>
+              <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
+            </svg>
+          </div>
+          <div class="review-card__stars" aria-label="5 estrellas">★★★★★</div>
+          <p class="review-card__text">"Excelente servicio y atención a los pacientes, siempre te recuerdan tu cita y dan seguimiento. ¡100% recomendado!"</p>
+        </div>
+        <!-- CARD 2 -->
+        <div class="review-card reveal">
+          <div class="review-card__header">
+            <div class="review-card__left">
+              <div class="review-avatar" style="background:#A855A0" aria-hidden="true">A</div>
+              <div>
+                <span class="review-card__name">Adriana Vazquez</span>
+                <span class="review-card__date">Paciente verificada</span>
+              </div>
+            </div>
+            <svg class="google-g" viewBox="0 0 24 24" aria-label="Google review">
+              <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
+              <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
+              <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/>
+              <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
+            </svg>
+          </div>
+          <div class="review-card__stars" aria-label="5 estrellas">★★★★★</div>
+          <p class="review-card__text">"Todo muy profesional, la doctora resuelve todas tus dudas, y los tratamientos son excelentes, no tuve ninguna molestia posterior al tratamiento."</p>
+        </div>
+        <!-- CARD 3 -->
+        <div class="review-card reveal">
+          <div class="review-card__header">
+            <div class="review-card__left">
+              <div class="review-avatar" style="background:#223B30" aria-hidden="true">L</div>
+              <div>
+                <span class="review-card__name">Luz Velazquez</span>
+                <span class="review-card__date">Paciente verificada · Local Guide</span>
+              </div>
+            </div>
+            <svg class="google-g" viewBox="0 0 24 24" aria-label="Google review">
+              <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
+              <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
+              <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/>
+              <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
+            </svg>
+          </div>
+          <div class="review-card__stars" aria-label="5 estrellas">★★★★★</div>
+          <p class="review-card__text">"Muy profesionales las doctoras, te dan mucha información sobre lo que necesitas y opciones que puedes llevar. Son muy atentas en el consultorio."</p>
+        </div>
+      </div>
+
+      <!-- BOTÓN GOOGLE MAPS -->
+      <div style="text-align:center; margin-top:2rem;">
+        <a href="https://maps.app.goo.gl/hDMZDDf55ABQSLPD8"
+           target="_blank" rel="noopener noreferrer"
+           class="btn btn-ghost-dark"
+           style="display:inline-flex; align-items:center; gap:0.5rem;">
+          <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
+            <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
+            <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/>
+            <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
+          </svg>
+          Ver todas las reseñas en Google Maps
+        </a>
+      </div>
+
+      <p style="text-align:center; font-size:0.75rem; color:var(--text-mute); margin-top:1.5rem; font-style:italic;">
+        Reseñas verificadas de pacientes reales en Google.
+      </p>
+    </div>
+  </section>
+
+  <!-- ════ ANTES / DESPUÉS ════ -->
+  <section class="ba-section" aria-labelledby="ba-title">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker">Casos reales</span>
+        <h2 id="ba-title">Resultados que se notan</h2>
+        <p>Un vistazo a algunos de nuestros tratamientos más frecuentes.</p>
+      </div>
+      <div class="ba-grid">
+        <!-- SLIDER 1 — Ortodoncia -->
+        <div class="ba-card">
+          <div class="ba-slider" data-slider="1" role="img" aria-label="Antes y después de ortodoncia">
+            <div class="ba-slider__before"><img src="assets/img/ba-invisalign-antes.png" alt="Antes ortodoncia" loading="lazy" /></div>
+            <div class="ba-slider__after" id="ba-after-1"><img src="assets/img/ba-invisalign-despues.png" alt="Después ortodoncia" loading="lazy" /></div>
+            <div class="ba-slider__handle" id="ba-handle-1" aria-hidden="true"><div class="ba-slider__btn"><span class="ba-slider__arrow" aria-hidden="true">‹›</span></div></div>
+            <span class="ba-slider__tag ba-slider__tag--before" aria-hidden="true">Antes</span>
+            <span class="ba-slider__tag ba-slider__tag--after" aria-hidden="true">Después</span>
+          </div>
+          <div class="ba-card__label">Ortodoncia</div>
+        </div>
+        <!-- SLIDER 2 — Endodoncia -->
+        <div class="ba-card">
+          <div class="ba-slider" data-slider="2" role="img" aria-label="Antes y después de endodoncia">
+            <div class="ba-slider__before"><img src="assets/img/ba-implante-antes.png" alt="Antes endodoncia" loading="lazy" /></div>
+            <div class="ba-slider__after" id="ba-after-2"><img src="assets/img/ba-implante-despues.png" alt="Después endodoncia" loading="lazy" /></div>
+            <div class="ba-slider__handle" id="ba-handle-2" aria-hidden="true"><div class="ba-slider__btn"><span class="ba-slider__arrow" aria-hidden="true">‹›</span></div></div>
+            <span class="ba-slider__tag ba-slider__tag--before" aria-hidden="true">Antes</span>
+            <span class="ba-slider__tag ba-slider__tag--after" aria-hidden="true">Después</span>
+          </div>
+          <div class="ba-card__label">Endodoncia</div>
+        </div>
+        <!-- SLIDER 3 — Limpieza Dental -->
+        <div class="ba-card">
+          <div class="ba-slider" data-slider="3" role="img" aria-label="Antes y después de limpieza dental">
+            <div class="ba-slider__before"><img src="assets/img/ba-blanqueamiento-antes.png" alt="Antes limpieza dental" loading="lazy" /></div>
+            <div class="ba-slider__after" id="ba-after-3"><img src="assets/img/ba-blanqueamiento-despues.png" alt="Después limpieza dental" loading="lazy" /></div>
+            <div class="ba-slider__handle" id="ba-handle-3" aria-hidden="true"><div class="ba-slider__btn"><span class="ba-slider__arrow" aria-hidden="true">‹›</span></div></div>
+            <span class="ba-slider__tag ba-slider__tag--before" aria-hidden="true">Antes</span>
+            <span class="ba-slider__tag ba-slider__tag--after" aria-hidden="true">Después</span>
+          </div>
+          <div class="ba-card__label">Limpieza Dental</div>
+        </div>
+        <!-- SLIDER 4 — Guardas Dentales -->
+        <div class="ba-card">
+          <div class="ba-slider" data-slider="4" role="img" aria-label="Antes y después de guardas dentales">
+            <div class="ba-slider__before"><img src="assets/img/ba-carillas-antes.png" alt="Antes guardas dentales" loading="lazy" /></div>
+            <div class="ba-slider__after" id="ba-after-4"><img src="assets/img/ba-carillas-despues.png" alt="Después guardas dentales" loading="lazy" /></div>
+            <div class="ba-slider__handle" id="ba-handle-4" aria-hidden="true"><div class="ba-slider__btn"><span class="ba-slider__arrow" aria-hidden="true">‹›</span></div></div>
+            <span class="ba-slider__tag ba-slider__tag--before" aria-hidden="true">Antes</span>
+            <span class="ba-slider__tag ba-slider__tag--after" aria-hidden="true">Después</span>
+          </div>
+          <div class="ba-card__label">Guardas Dentales Nocturnas</div>
+        </div>
+      </div>
+      <p class="ba-note" style="color:rgba(248,248,246,0.75)">⚠️ Estas imágenes son de ejemplo.</p>
+    </div>
+  </section>
+
+  <!-- ════ BOOKING ════ -->
+  <section id="booking" aria-labelledby="booking-title">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-kicker">Agenda tu consulta</span>
+        <h2 id="booking-title">Reserva tu cita</h2>
+        <p>Elige el día y horario que mejor te acomode.</p>
+      </div>
+      <div class="booking-grid">
+        <div class="booking-widget reveal" aria-label="Sistema de agenda online">
+          <div class="booking-widget-header">
+            <h3>Consulta con Dentistik</h3>
+            <p>Selecciona el día y horario disponible</p>
+          </div>
+          <div class="booking-month">
+            <button class="booking-nav" id="booking-prev" aria-label="Mes anterior" disabled>‹</button>
+            <span class="booking-month-label" id="booking-month-label"></span>
+            <button class="booking-nav" id="booking-next" aria-label="Mes siguiente">›</button>
+          </div>
+          <div class="booking-weekdays" aria-hidden="true">
+            <span>Lu</span><span>Ma</span><span>Mi</span><span>Ju</span><span>Vi</span><span>Sá</span><span>Do</span>
+          </div>
+          <div class="booking-days" id="booking-days" role="grid" aria-label="Selecciona una fecha"></div>
+          <div class="booking-slots" id="booking-slots" hidden aria-live="polite">
+            <p class="booking-slots-label">Horarios disponibles</p>
+            <div class="booking-slots-grid">
+              <button class="slot" data-time="10:00 AM">10:00 AM</button>
+              <button class="slot" data-time="10:30 AM">10:30 AM</button>
+              <button class="slot slot--busy" disabled>11:00 AM</button>
+              <button class="slot" data-time="11:30 AM">11:30 AM</button>
+              <button class="slot slot--busy" disabled>12:00 PM</button>
+              <button class="slot" data-time="12:30 PM">12:30 PM</button>
+              <button class="slot" data-time="4:00 PM">4:00 PM</button>
+              <button class="slot slot--busy" disabled>4:30 PM</button>
+              <button class="slot" data-time="5:00 PM">5:00 PM</button>
+              <button class="slot" data-time="6:00 PM">6:00 PM</button>
+            </div>
+          </div>
+          <div class="booking-form-wrap" id="booking-form-wrap" hidden>
+            <form class="booking-form" id="booking-form" novalidate>
+              <input type="text" placeholder="Tu nombre" class="booking-input" required />
+              <input type="tel" placeholder="Tu teléfono o WhatsApp" class="booking-input" required />
+              <button type="submit" class="btn btn-primary btn-full booking-confirm">Confirmar turno</button>
+            </form>
+          </div>
+          <div class="booking-success" id="booking-success" hidden>
+            <div class="booking-success-icon" aria-hidden="true">🕐</div>
+            <p><strong>¡Próximamente disponible!</strong></p>
+            <p class="booking-success-sub">Por ahora, escríbenos por WhatsApp y te respondemos rápidamente.</p>
+          </div>
+          <p class="booking-demo-label" aria-hidden="true">
+            <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+            Sistema de agenda seguro · Confirmación en menos de 24 hs
+          </p>
+        </div>
+        <div class="booking-contact reveal">
+          <div class="booking-contact-inner">
+            <span class="section-kicker">O contáctanos directo</span>
+            <h3>¿Preferís hablar con nosotras?</h3>
+            <p>Respondemos en menos de una hora durante el horario de atención.</p>
+            <a href="https://wa.me/524499065314?text=Hola%20Dentistik%2C%20quiero%20agendar%20una%20consulta" target="_blank" rel="noopener noreferrer" class="booking-wa-btn">
+              <svg width="22" height="22" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.124.558 4.117 1.534 5.849L0 24l6.335-1.512A11.946 11.946 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.814 9.814 0 01-5.003-1.373l-.359-.212-3.754.897.934-3.65-.235-.374A9.799 9.799 0 012.182 12C2.182 6.576 6.576 2.182 12 2.182S21.818 6.576 21.818 12 17.424 21.818 12 21.818z"/></svg>
+              Escribir por WhatsApp
+            </a>
+            <a href="tel:+524499065314" class="booking-phone-btn">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.21 9.69a19.79 19.79 0 01-3.07-8.67A2 2 0 012.11 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8.09a16 16 0 006 6l.45-.45a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+              +52 449 906 5314
+            </a>
+            <div class="booking-info-item">
+              <strong>Primera visita</strong>
+              <span>Revisión con toma de signos vitales incluida</span>
+            </div>
+            <div class="booking-info-item">
+              <strong>Salud Bucal Integral</strong>
+              <span>Ortodoncia, endodoncia, limpieza y más</span>
+            </div>
+            <div class="booking-info-item">
+              <strong>Ubicación</strong>
+              <span>Jardines de la Cruz, Aguascalientes</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════ SERVICIOS ════ -->
+  <section id="servicios" aria-labelledby="servicios-title">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-kicker">¿Qué necesitas?</span>
+        <h2 id="servicios-title">Servicios</h2>
+        <p>Salud bucal integral para cada etapa y cada necesidad.</p>
+      </div>
+      <div class="services-grid">
+        <!-- CARD FEATURED -->
+        <div class="service-card service-card--featured">
+          <div class="service-card__img">
+            <img src="assets/img/service-rehabilitacion.jpg" alt="Revisión integral en Dentistik" loading="lazy" />
+            <div class="service-card__badges"><span class="badge badge-laser">✨ Especialidad principal</span></div>
+          </div>
+          <div class="service-card__body">
+            <span class="section-kicker">Lo nuestro</span>
+            <h3 class="service-card__title">Revisión y Diagnóstico Integral</h3>
+            <p class="service-card__desc">Antes de cualquier tratamiento tomamos tu presión arterial y glucosa, porque no solo nos importa el diente, nos importa tu salud completa.</p>
+            <a href="#booking" class="service-card__link">Agendar cita →</a>
+          </div>
+        </div>
+        <!-- CARD -->
+        <div class="service-card">
+          <div class="service-card__img">
+            <img src="assets/img/service-cosmetica.jpg" alt="Ortodoncia en Dentistik" loading="lazy" />
+          </div>
+          <div class="service-card__body">
+            <h3 class="service-card__title">Ortodoncia</h3>
+            <p class="service-card__desc">Brackets y ortopedia maxilar, incluida la disyunción en pacientes en crecimiento.</p>
+            <a href="#booking" class="service-card__link">Agendar cita →</a>
+          </div>
+        </div>
+        <!-- CARD -->
+        <div class="service-card">
+          <div class="service-card__img">
+            <img src="assets/img/service-laser.png" alt="Endodoncia en Dentistik" loading="lazy" />
+          </div>
+          <div class="service-card__body">
+            <h3 class="service-card__title">Endodoncia</h3>
+            <p class="service-card__desc">Tratamiento de conducto realizado con precisión para salvar tu pieza dental.</p>
+            <a href="#booking" class="service-card__link">Agendar cita →</a>
+          </div>
+        </div>
+        <!-- CARD -->
+        <div class="service-card">
+          <div class="service-card__img">
+            <img src="assets/img/service-coronas.webp" alt="Limpieza dental en Dentistik" loading="lazy" />
+          </div>
+          <div class="service-card__body">
+            <h3 class="service-card__title">Limpieza Dental</h3>
+            <p class="service-card__desc">Profilaxis profesional para mantener tu boca sana y prevenir enfermedades.</p>
+            <a href="#booking" class="service-card__link">Agendar cita →</a>
+          </div>
+        </div>
+        <!-- CARD -->
+        <div class="service-card">
+          <div class="service-card__img">
+            <img src="assets/img/service-carillas.jpg" alt="Guardas dentales en Dentistik" loading="lazy" />
+          </div>
+          <div class="service-card__body">
+            <h3 class="service-card__title">Guardas Dentales Nocturnas</h3>
+            <p class="service-card__desc">Protección a la medida para bruxismo y desgaste dental mientras duermes.</p>
+            <a href="#booking" class="service-card__link">Agendar cita →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════ EQUIPO ════ -->
+  <section id="doctora" aria-labelledby="doctora-title">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about__img-wrap reveal">
+          <img class="about__img" src="assets/img/doctor.jpg" alt="Equipo Dentistik" loading="lazy" />
+        </div>
+        <div class="about__content reveal">
+          <span class="section-kicker">Sobre nosotras</span>
+          <h2 class="about__name" id="doctora-title">Equipo Dentistik</h2>
+          <p class="about__title">Cuerpo de odontólogas · Miembro AMO / AAO / WFO</p>
+          <p class="about__bio">Somos un equipo de doctoras dedicado a la salud bucal integral en Aguascalientes. Creemos que la boca es parte de la salud general del paciente, por eso revisamos presión arterial y glucosa antes de cada tratamiento.</p>
+          <p class="about__bio">Contamos con licencia sanitaria COFEPRIS 260101200A00078 y somos miembro de las asociaciones de ortodoncia AMO, AAO y WFO. Nos enfocan la cercanía, la transparencia y explicarte, simple y fácil, lo que pasa en tu boca.</p>
+          <p class="about__bio"><em>"Recuerda que somos del área de la salud y nuestra única preocupación no tiene que ser el diente."</em></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════ FAQ ════ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-kicker">Preguntas frecuentes</span>
+        <h2 id="faq-title">Todo lo que te preguntas</h2>
+        <p>Las dudas más comunes antes de agendar.</p>
+      </div>
+      <details class="faq-item reveal" open>
+        <summary>¿Por qué revisan presión arterial y glucosa antes de un tratamiento?<span class="faq-item__icon" aria-hidden="true">+</span></summary>
+        <p class="faq-item__body">Porque tu salud bucal está conectada con tu salud general. Tomar tus signos vitales antes de un procedimiento nos ayuda a atenderte de forma más segura e integral.</p>
+      </details>
+      <details class="faq-item reveal">
+        <summary>¿Atienden ortodoncia para niños y adultos?<span class="faq-item__icon" aria-hidden="true">+</span></summary>
+        <p class="faq-item__body">Sí. Trabajamos ortopedia maxilar en pacientes en crecimiento y ortodoncia con brackets en adolescentes y adultos.</p>
+      </details>
+      <details class="faq-item reveal">
+        <summary>¿Qué incluye la primera consulta?<span class="faq-item__icon" aria-hidden="true">+</span></summary>
+        <p class="faq-item__body">Una revisión y diagnóstico integral, con toma de signos vitales, para definir junto contigo el mejor plan de tratamiento.</p>
+      </details>
+      <details class="faq-item reveal">
+        <summary>¿Cómo agendo una cita?<span class="faq-item__icon" aria-hidden="true">+</span></summary>
+        <p class="faq-item__body">Puedes escribirnos directo por WhatsApp al +52 449 906 5314 o usar el calendario de esta página.</p>
+      </details>
+      <div class="faq-cta reveal">
+        <p>¿Otra duda? Escríbenos directamente.</p>
+        <a href="https://wa.me/524499065314?text=Hola%20Dentistik%2C%20tengo%20una%20duda" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+          Escribir por WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════ UBICACIÓN ════ -->
+  <section id="ubicacion" aria-labelledby="ubicacion-title">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-kicker">Nos encontramos en</span>
+        <h2 id="ubicacion-title">Ubicación</h2>
+        <p>Jardines de la Cruz, Aguascalientes</p>
+      </div>
+      <div class="locations-grid reveal">
+        <div class="location-info">
+          <h3>Dentistik Consultorio Dental</h3>
+          <div class="location-detail">
+            <span class="location-detail__icon" aria-hidden="true">📍</span>
+            <div><strong>Dirección</strong>Jacarandas 108-A, Jardines de la Cruz, C.P. 20250, Aguascalientes, Ags., México</div>
+          </div>
+          <div class="location-detail">
+            <span class="location-detail__icon" aria-hidden="true">📱</span>
+            <div><strong>WhatsApp</strong><a href="https://wa.me/524499065314" style="color:var(--gold-dark)">+52 449 906 5314</a></div>
+          </div>
+          <div class="location-detail">
+            <span class="location-detail__icon" aria-hidden="true">🕐</span>
+            <div><strong>Horario</strong>Lunes a Viernes · 10:00 a.m. – 8:00 p.m.</div>
+          </div>
+          <div class="location-detail">
+            <span class="location-detail__icon" aria-hidden="true">✉️</span>
+            <div><strong>Email</strong><a href="mailto:clinicadentistik@gmail.com" style="color:var(--gold-dark)">clinicadentistik@gmail.com</a></div>
+          </div>
+          <div style="margin-top:1.75rem">
+            <a href="#booking" class="btn btn-primary" style="display:inline-flex">Agendar consulta</a>
+          </div>
+        </div>
+        <div class="map-wrap reveal">
+          <iframe title="Ubicación Dentistik"
+            src="https://maps.google.com/maps?q=21.8775709,-102.2754816&t=&z=16&ie=UTF8&iwloc=&output=embed"
+            allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════ FOOTER ════ -->
+  <footer class="footer" aria-label="Pie de página">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <span class="footer__logo">Dentistik</span>
+          <span class="footer__logo-sub">Consultorio Dental · Aguascalientes</span>
+          <p>Salud bucal integral con un equipo de doctoras certificadas AMO / AAO / WFO. COFEPRIS 260101200A00078.</p>
+        </div>
+        <div>
+          <span class="footer__col-title">Servicios</span>
+          <ul class="footer__col-links">
+            <li><a href="#servicios">Revisión Integral</a></li>
+            <li><a href="#servicios">Ortodoncia</a></li>
+            <li><a href="#servicios">Endodoncia</a></li>
+            <li><a href="#servicios">Limpieza Dental</a></li>
+            <li><a href="#servicios">Guardas Dentales</a></li>
+          </ul>
+        </div>
+        <div>
+          <span class="footer__col-title">Consultorio</span>
+          <ul class="footer__col-links">
+            <li><a href="#doctora">Sobre Nosotras</a></li>
+            <li><a href="#testimonios">Testimonios</a></li>
+            <li><a href="#ubicacion">Ubicación</a></li>
+            <li><a href="#faq">Preguntas Frecuentes</a></li>
+          </ul>
+        </div>
+        <div>
+          <span class="footer__col-title">Contacto</span>
+          <ul class="footer__col-links">
+            <li><a href="https://wa.me/524499065314" target="_blank" rel="noopener noreferrer">WhatsApp: +52 449 906 5314</a></li>
+            <li><a href="#ubicacion">Jacarandas 108-A, Aguascalientes</a></li>
+            <li><a href="#booking">Agendar consulta</a></li>
+            <li><a href="https://www.instagram.com/dentistik_/" target="_blank" rel="noopener noreferrer">Instagram: @dentistik_</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copy">© 2026 Dentistik · Consultorio Dental · Aguascalientes</p>
+        <div class="footer__socials">
+          <!-- Instagram -->
+          <a href="https://www.instagram.com/dentistik_/" target="_blank" rel="noopener noreferrer" class="footer__social" aria-label="Instagram">
+            <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+          </a>
+          <!-- Facebook -->
+          <a href="https://www.facebook.com/dentistik" target="_blank" rel="noopener noreferrer" class="footer__social" aria-label="Facebook">
+            <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.891h-2.33v6.987C18.343 21.128 22 16.991 22 12z"/></svg>
+          </a>
+          <!-- Threads -->
+          <a href="https://www.threads.net/@dentistik_" target="_blank" rel="noopener noreferrer" class="footer__social" aria-label="Threads">
+            <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.523-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.317-6.015-2.906.02-5.1.94-6.523 2.732-1.33 1.673-2.017 4.093-2.044 7.19.027 3.097.714 5.517 2.044 7.19 1.423 1.793 3.617 2.713 6.523 2.732 2.623-.018 4.358-.643 5.8-2.09 1.638-1.646 1.607-3.667 1.086-4.887-.307-.72-.86-1.318-1.62-1.776-.185 1.316-.605 2.37-1.255 3.14-.87 1.033-2.107 1.6-3.676 1.687-1.19.066-2.34-.213-3.24-.786-1.062-.674-1.688-1.71-1.763-2.92-.145-2.335 1.744-4.017 4.703-4.19a10.9 10.9 0 012.464.12c-.101-.62-.31-1.114-.626-1.472-.432-.489-1.1-.737-1.988-.737h-.02c-.71.005-1.686.196-2.303.977l-1.639-1.226c.826-1.045 2.098-1.618 3.582-1.618h.03c2.573.017 4.108 1.585 4.26 4.313.088.016.176.033.263.052 1.37.3 2.474 1.026 3.196 2.1.99 1.468 1.028 3.798-.99 5.81-1.795 1.79-4.014 2.605-7.196 2.628zm.514-9.928c-.166 0-.334.006-.505.017-1.752.104-2.786.98-2.71 2.297.075 1.297 1.31 1.9 2.61 1.826 1.23-.07 2.663-.578 2.897-3.33a9.34 9.34 0 00-2.292-.81z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ════ WHATSAPP FLOAT ════ -->
+  <a href="https://wa.me/524499065314?text=Hola%20Dentistik%2C%20quiero%20agendar%20una%20consulta" target="_blank" rel="noopener noreferrer"
+     class="wa-float" id="wa-float" aria-label="Agendar por WhatsApp">
+    <svg class="wa-float__icon" width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.124.558 4.117 1.534 5.849L0 24l6.335-1.512A11.946 11.946 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.814 9.814 0 01-5.003-1.373l-.359-.212-3.754.897.934-3.65-.235-.374A9.799 9.799 0 012.182 12C2.182 6.576 6.576 2.182 12 2.182S21.818 6.576 21.818 12 17.424 21.818 12 21.818z"/></svg>
+    <span class="wa-float__text">¿Hablamos?</span>
+  </a>
+
+  <script defer src="lib/gsap.min.js?v=20260702"></script>
+  <script defer src="lib/ScrollTrigger.min.js?v=20260702"></script>
+  <script defer src="main.js?v=20260702"></script>
+</body>
+</html>

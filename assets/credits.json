@@ -1,0 +1,35 @@
+{
+  "hero": {
+    "src": "assets/img/hero.jpg",
+    "title": "KINO Architects - Pony Pediatric Dental Clinic - Photo 11 (Photography by Keisuke Miyamoto).jpg",
+    "creator": "準建築人手札網站 Forgemind ArchiMedia",
+    "creator_url": "https://www.flickr.com/photos/44343967@N00",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/44343967@N00/11509137833",
+    "source": "flickr"
+  },
+  "doctor-hero": {
+    "src": "assets/img/doctor-hero.jpg",
+    "title": "Dentist advertisement",
+    "creator": "21limited",
+    "creator_url": "https://www.flickr.com/photos/69451390@N02",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/69451390@N02/7995919325",
+    "source": "flickr"
+  },
+  "doctor": {
+    "src": "assets/img/doctor.jpg",
+    "title": "22-0008-128 LCDR Hillary Metcalf",
+    "creator": "NavyMedicine",
+    "creator_url": "https://www.flickr.com/photos/61270229@N05",
+    "license": "pdm",
+    "license_version": "1.0",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/61270229@N05/52218359721",
+    "source": "flickr"
+  }
+}
